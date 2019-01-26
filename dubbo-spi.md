@@ -1,1 +1,0 @@
-[dubbo spi](https://github.com/fanhaoyuegroup/interest-group/blob/master/document/dubbo/2018-12-05-Dubbo%20SPI%20%E6%9C%BA%E5%88%B6.md)
